@@ -1,0 +1,32 @@
+# Light adaptation of Omalaunch.
+mode = "light"
+
+accent = "#287fc1"
+selection = "#cfe9fa"
+muted = "#7b8b96"
+
+background = "#fbfdff"
+dark_background = "#f1f6fa"
+darker_background = "#e3ecf3"
+lighter_background = "#ffffff"
+
+foreground = "#17364a"
+dark_foreground = "#526b7b"
+light_foreground = "#102f43"
+bright_foreground = "#08263a"
+
+red = "#c46455"
+yellow = "#919b2f"
+orange = "#cf704f"
+green = "#58965b"
+cyan = "#2b9c97"
+blue = "#287fc1"
+magenta = "#ca7258"
+brown = "#947064"
+
+bright_red = "#e47a66"
+bright_yellow = "#b1be39"
+bright_green = "#6bb968"
+bright_cyan = "#31bab2"
+bright_blue = "#3d9de2"
+bright_magenta = "#ed8766"
